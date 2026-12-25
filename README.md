@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi everyone, I'm ChristineCLewis361 ⚡
 
-<!--
-**ChristineCLewis361/ChristineCLewis361** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Technical writer · Diving into Bash
 
-Here are some ideas to get you started:
+> Morning! Practicing competitive programming | Database engineer | Rust ✌️
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- CLI design
+- web performance
+- 🌱 Learning Ukrainian and Mandarin
+- 💬 Ask me about CLI design
+- 🔭 Currently building an open-source library
+- 📍 Based in Cambridge, United States
+- `Perl`
+- `Scala`
+- `Ruby`
+- `Swift & iOS`
+- `Python & pandas`
+- `C#`
+- `Zig`
